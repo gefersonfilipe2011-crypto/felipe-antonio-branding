@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Branding — Vereador Felipe Antonio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;600&display=swap');
+
+  :root {
+    --azul: #1A3A6B;
+    --verde: #2E7D32;
+    --amarelo: #F5A623;
+    --branco: #FFFFFF;
+    --cinza-claro: #F4F6F9;
+    --cinza-texto: #444;
+    --borda: #E0E6EF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--cinza-texto);
+    background: #fff;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  /* CAPA */
+  .capa {
+    background: linear-gradient(135deg, var(--azul) 0%, #0d2247 60%, var(--verde) 100%);
+    color: white;
+    padding: 80px 60px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    page-break-after: always;
+  }
+
+  .capa::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .capa-badge {
+    display: inline-block;
+    background: rgba(245,166,35,0.2);
+    border: 1px solid var(--amarelo);
+    color: var(--amarelo);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 32px;
+  }
+
+  .capa h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+  }
+
+  .capa h1 span { color: var(--amarelo); }
+
+  .capa h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    opacity: 0.85;
+    margin-bottom: 40px;
+  }
+
+  .capa-divider {
+    width: 80px;
+    height: 4px;
+    background: var(--amarelo);
+    border-radius: 2px;
+    margin-bottom: 40px;
+  }
+
+  .capa-pillars {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 60px;
+  }
+
+  .capa-pill {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 1px;
+  }
+
+  .capa-tagline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--amarelo);
+    letter-spacing: 1px;
+  }
+
+  .capa-local {
+    font-size: 13px;
+    opacity: 0.6;
+    margin-top: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* SEÇÕES */
+  .secao {
+    padding: 60px;
+    page-break-inside: avoid;
+  }
+
+  .secao-alt { background: var(--cinza-claro); }
+
+  .secao-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .secao-numero {
+    width: 44px;
+    height: 44px;
+    background: var(--azul);
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .secao-titulo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    color: var(--azul);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .secao-subtitulo {
+    font-size: 13px;
+    color: #888;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  /* DESTAQUE */
+  .destaque {
+    background: var(--azul);
+    color: white;
+    border-radius: 12px;
+    padding: 28px 36px;
+    margin-bottom: 32px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .destaque::before {
+    content: '"';
+    font-family: 'Montserrat', sans-serif;
+    font-size: 120px;
+    font-weight: 900;
+    color: rgba(255,255,255,0.08);
+    position: absolute;
+    top: -20px;
+    left: 20px;
+    line-height: 1;
+  }
+
+  .destaque p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* GRID */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+
+  /* CARDS */
+  .card {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 24px;
+  }
+
+  .card-titulo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--azul);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .card-verde { border-top: 4px solid var(--verde); }
+  .card-azul { border-top: 4px solid var(--azul); }
+  .card-amarelo { border-top: 4px solid var(--amarelo); }
+
+  /* TABELA */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  thead tr { background: var(--azul); color: white; }
+  thead th {
+    padding: 14px 18px;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  tbody tr:nth-child(even) { background: var(--cinza-claro); }
+  tbody td { padding: 12px 18px; border-bottom: 1px solid var(--borda); }
+
+  /* PALETA */
+  .paleta { display: flex; gap: 16px; margin: 24px 0; }
+
+  .cor-bloco {
+    flex: 1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  }
+
+  .cor-preview {
+    height: 80px;
+  }
+
+  .cor-info {
+    background: white;
+    padding: 12px;
+    border: 1px solid var(--borda);
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+  }
+
+  .cor-nome {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    color: var(--azul);
+  }
+
+  .cor-hex {
+    font-size: 11px;
+    color: #888;
+    font-family: monospace;
+  }
+
+  .cor-uso {
+    font-size: 11px;
+    color: var(--cinza-texto);
+    margin-top: 4px;
+  }
+
+  /* TAGS */
+  .tag {
+    display: inline-block;
+    background: var(--cinza-claro);
+    border: 1px solid var(--borda);
+    color: var(--azul);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin: 3px;
+    font-family: 'Montserrat', sans-serif;
+  }
+
+  .tag-verde { background: #E8F5E9; border-color: var(--verde); color: var(--verde); }
+  .tag-amarelo { background: #FFF8E1; border-color: var(--amarelo); color: #8a6000; }
+
+  /* TOM DE VOZ */
+  .tom-bloco {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--borda);
+    margin-bottom: 16px;
+  }
+
+  .tom-header {
+    padding: 10px 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    color: white;
+    letter-spacing: 0.5px;
+  }
+
+  .tom-sim { background: var(--verde); }
+  .tom-nao { background: #c0392b; }
+
+  .tom-body { padding: 14px 16px; }
+  .tom-item { padding: 6px 0; border-bottom: 1px solid var(--borda); font-size: 13px; }
+  .tom-item:last-child { border-bottom: none; }
+
+  /* ROTEIROS */
+  .roteiro {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    margin-bottom: 28px;
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  .roteiro-header {
+    background: var(--azul);
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .roteiro-num {
+    width: 36px;
+    height: 36px;
+    background: var(--amarelo);
+    color: var(--azul);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .roteiro-tema {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+  }
+
+  .roteiro-formato {
+    margin-left: auto;
+    background: rgba(255,255,255,0.15);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .roteiro-body { padding: 24px; }
+
+  .roteiro-bloco {
+    margin-bottom: 18px;
+  }
+
+  .roteiro-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 8px;
+  }
+
+  .roteiro-label-gancho { color: #c0392b; }
+  .roteiro-label-dev { color: var(--azul); }
+  .roteiro-label-cta { color: var(--verde); }
+
+  .roteiro-texto {
+    background: var(--cinza-claro);
+    border-left: 3px solid var(--borda);
+    padding: 14px 16px;
+    border-radius: 0 8px 8px 0;
+    font-size: 13px;
+    line-height: 1.8;
+    font-style: italic;
+    color: #333;
+  }
+
+  .roteiro-gancho-texto {
+    border-left-color: #c0392b;
+    background: #fdf2f2;
+  }
+
+  .roteiro-dev-texto {
+    border-left-color: var(--azul);
+    background: #f0f4fc;
+  }
+
+  .roteiro-cta-texto {
+    border-left-color: var(--verde);
+    background: #f0f7f0;
+  }
+
+  .roteiro-dica {
+    margin-top: 14px;
+    background: #FFF8E1;
+    border: 1px dashed var(--amarelo);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 12px;
+    color: #6b4c00;
+  }
+
+  .roteiro-dica strong {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    color: #8a6000;
+  }
+
+  /* PILARES */
+  .pilar {
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+  }
+
+  .pilar-azul { background: linear-gradient(135deg, #EBF0FA, #D6E0F7); border: 1px solid #B8CBF0; }
+  .pilar-verde { background: linear-gradient(135deg, #E8F5E9, #D0EDD1); border: 1px solid #A5D6A7; }
+  .pilar-amarelo { background: linear-gradient(135deg, #FFF8E1, #FFF0C0); border: 1px solid #FFE082; }
+
+  .pilar-numero {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    opacity: 0.12;
+    line-height: 1;
+    margin-bottom: -10px;
+  }
+
+  .pilar-titulo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: var(--azul);
+  }
+
+  .pilar-subtitulo {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #777;
+    margin-bottom: 12px;
+  }
+
+  /* PRISMA */
+  .prisma {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 24px 0;
+  }
+
+  .prisma-item {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid var(--borda);
+  }
+
+  .prisma-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--azul);
+    margin-bottom: 8px;
+  }
+
+  /* RODAPÉ */
+  .rodape {
+    background: var(--azul);
+    color: white;
+    padding: 40px 60px;
+    text-align: center;
+  }
+
+  .rodape-tagline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--amarelo);
+    margin-bottom: 8px;
+  }
+
+  .rodape-nome {
+    font-size: 14px;
+    opacity: 0.7;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* PRINT */
+  @media print {
+    body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    .capa { min-height: auto; padding: 60px; }
+    .secao { padding: 40px 60px; }
+    .roteiro { break-inside: avoid; }
+  }
+
+  /* UTILS */
+  ul { padding-left: 20px; }
+  ul li { margin-bottom: 6px; }
+  p { margin-bottom: 10px; }
+  strong { font-weight: 600; }
+
+  .separador {
+    border: none;
+    border-top: 2px solid var(--borda);
+    margin: 32px 0;
+  }
+
+  .bio-box {
+    background: #1a1a2e;
+    color: white;
+    border-radius: 16px;
+    padding: 24px 28px;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 2;
+    margin: 16px 0;
+  }
+
+  .inline-verde { color: var(--verde); font-weight: 700; }
+  .inline-amarelo { color: var(--amarelo); font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- CAPA -->
+<div class="capa">
+  <div class="capa-badge">Branding Completo · 2026</div>
+  <h1>Vereador<br><span>Felipe Antonio</span></h1>
+  <h2>Pedro Teixeira · Minas Gerais</h2>
+  <div class="capa-divider"></div>
+  <div class="capa-pillars">
+    <div class="capa-pill">🛡 Família</div>
+    <div class="capa-pill">⚡ Juventude</div>
+    <div class="capa-pill">⚽ Esporte</div>
+  </div>
+  <div class="capa-tagline">"Raiz forte. Futuro certo."</div>
+  <div class="capa-local">Pedro Teixeira · MG · 2.000 habitantes</div>
+</div>
+
+
+<!-- SEÇÃO 1: ESSÊNCIA -->
+<div class="secao">
+  <div class="secao-header">
+    <div class="secao-numero">1</div>
+    <div>
+      <div class="secao-titulo">Essência da Marca</div>
+      <div class="secao-subtitulo">O que Felipe Antonio representa</div>
+    </div>
+  </div>
+
+  <div class="destaque">
+    <p>"Um dos nossos que decidiu fazer diferença."</p>
+  </div>
+
+  <p>Em cidade pequena, o maior ativo político não é o cargo — é a <strong>pertença</strong>. Felipe não é "o vereador". Ele é o Felipe, que cresceu aqui, conhece todo mundo pelo nome, e resolveu lutar por dentro do sistema pelo que sempre acreditou: família, jovem e esporte.</p>
+
+  <div class="grid-2" style="margin-top: 28px;">
+    <div class="card card-verde">
+      <div class="card-titulo">✅ Felipe É</div>
+      <ul>
+        <li>Próximo, presente, real</li>
+        <li>Defensor das famílias</li>
+        <li>Acredita nos jovens</li>
+        <li>Fala simples e direto</li>
+        <li>Age, depois fala</li>
+      </ul>
+    </div>
+    <div class="card card-azul">
+      <div class="card-titulo">❌ Felipe NÃO É</div>
+      <ul>
+        <li>Político tradicional de palanque</li>
+        <li>Distante, técnico, formal</li>
+        <li>Promete e some</li>
+        <li>Fala difícil e burocrático</li>
+        <li>Construído por marqueteiro</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 2: POSICIONAMENTO -->
+<div class="secao secao-alt">
+  <div class="secao-header">
+    <div class="secao-numero">2</div>
+    <div>
+      <div class="secao-titulo">Posicionamento</div>
+      <div class="secao-subtitulo">Arquétipo e diferencial competitivo</div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card card-amarelo">
+      <div class="card-titulo">Arquétipo Principal — O Guardião</div>
+      <p>Protege o que importa: família, juventude, futuro da cidade. Não tem medo de defender o que acredita.</p>
+    </div>
+    <div class="card card-verde">
+      <div class="card-titulo">Arquétipo Secundário — O Cara do Povo</div>
+      <p>Não é herói distante. É o vizinho que virou vereador porque não aguentou mais ver potencial desperdiçado.</p>
+    </div>
+  </div>
+
+  <div style="margin-top: 28px;">
+    <strong>Posicionamento único (Only-ness):</strong>
+    <div class="destaque" style="margin-top: 12px; background: var(--verde);">
+      <p>"O único vereador de Pedro Teixeira que usa o esporte como ferramenta de transformação para proteger os jovens e as famílias da cidade."</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 3: IDENTIDADE VERBAL -->
+<div class="secao">
+  <div class="secao-header">
+    <div class="secao-numero">3</div>
+    <div>
+      <div class="secao-titulo">Identidade Verbal</div>
+      <div class="secao-subtitulo">Taglines, frases e bio</div>
+    </div>
+  </div>
+
+  <div style="background: linear-gradient(135deg, var(--azul), #0d2247); border-radius: 14px; padding: 36px; margin-bottom: 28px; text-align: center;">
+    <div style="color: rgba(255,255,255,0.6); font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 12px;">TAGLINE PRINCIPAL</div>
+    <div style="font-family: 'Montserrat', sans-serif; font-size: 36px; font-weight: 900; color: var(--amarelo); letter-spacing: 1px;">"Raiz forte. Futuro certo."</div>
+  </div>
+
+  <div class="grid-3">
+    <div class="card card-azul">
+      <div class="card-titulo">Tagline de Apoio 1</div>
+      <p><em>"Família, Juventude, Esporte — de verdade."</em></p>
+    </div>
+    <div class="card card-verde">
+      <div class="card-titulo">Tagline de Apoio 2</div>
+      <p><em>"Pedro Teixeira tem futuro. Os jovens provam isso todo dia."</em></p>
+    </div>
+    <div class="card card-amarelo">
+      <div class="card-titulo">Tagline de Apoio 3</div>
+      <p><em>"Quem planta no jovem, colhe uma cidade."</em></p>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <div style="margin-bottom: 24px;">
+    <strong style="font-family: 'Montserrat', sans-serif; color: var(--azul); text-transform: uppercase; font-size: 12px; letter-spacing: 1px;">Frase Central da Marca Pessoal</strong>
+    <div class="destaque" style="margin-top: 12px;">
+      <p>"A cidade que cuida dos seus jovens não precisa ter medo do amanhã."</p>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <strong style="font-family: 'Montserrat', sans-serif; color: var(--azul); text-transform: uppercase; font-size: 12px; letter-spacing: 1px;">Bio do Instagram</strong>
+  <div class="bio-box">
+    ⚽ <span class="inline-amarelo">Vereador · Pedro Teixeira/MG</span><br>
+    🛡 Família · Juventude · Esporte<br>
+    🌱 <span class="inline-verde">Raiz forte. Futuro certo.</span>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 4: IDENTIDADE VISUAL -->
+<div class="secao secao-alt">
+  <div class="secao-header">
+    <div class="secao-numero">4</div>
+    <div>
+      <div class="secao-titulo">Identidade Visual</div>
+      <div class="secao-subtitulo">Paleta, tipografia e símbolo</div>
+    </div>
+  </div>
+
+  <strong style="font-family: 'Montserrat', sans-serif; color: var(--azul); text-transform: uppercase; font-size: 12px; letter-spacing: 1px; display: block; margin-bottom: 16px;">Paleta de Cores Oficial</strong>
+
+  <div class="paleta">
+    <div class="cor-bloco">
+      <div class="cor-preview" style="background: #1A3A6B;"></div>
+      <div class="cor-info">
+        <div class="cor-nome">Azul Felipe</div>
+        <div class="cor-hex">#1A3A6B</div>
+        <div class="cor-uso">Cor primária. Confiança, seriedade, lealdade.</div>
+      </div>
+    </div>
+    <div class="cor-bloco">
+      <div class="cor-preview" style="background: #2E7D32;"></div>
+      <div class="cor-info">
+        <div class="cor-nome">Verde Pedro Teixeira</div>
+        <div class="cor-hex">#2E7D32</div>
+        <div class="cor-uso">Cor secundária. Futuro, comunidade, esperança.</div>
+      </div>
+    </div>
+    <div class="cor-bloco">
+      <div class="cor-preview" style="background: #F5A623;"></div>
+      <div class="cor-info">
+        <div class="cor-nome">Amarelo Energia</div>
+        <div class="cor-hex">#F5A623</div>
+        <div class="cor-uso">Cor de destaque. Juventude, otimismo, ação.</div>
+      </div>
+    </div>
+    <div class="cor-bloco">
+      <div class="cor-preview" style="background: #F4F6F9; border: 1px solid #ddd;"></div>
+      <div class="cor-info">
+        <div class="cor-nome">Branco / Cinza Claro</div>
+        <div class="cor-hex">#FFFFFF / #F4F6F9</div>
+        <div class="cor-uso">Fundo. Transparência, clareza, limpeza.</div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="separador">
+
+  <strong style="font-family: 'Montserrat', sans-serif; color: var(--azul); text-transform: uppercase; font-size: 12px; letter-spacing: 1px; display: block; margin-bottom: 16px;">Tipografia</strong>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Uso</th>
+        <th>Fonte</th>
+        <th>Peso</th>
+        <th>Onde Aplicar</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Nome / Títulos</strong></td>
+        <td>Montserrat</td>
+        <td>Bold / ExtraBold (700–800)</td>
+        <td>Banners, capas, materiais de campanha</td>
+      </tr>
+      <tr>
+        <td><strong>Subtítulos</strong></td>
+        <td>Montserrat</td>
+        <td>SemiBold (600)</td>
+        <td>Legendas, categorias, destaques</td>
+      </tr>
+      <tr>
+        <td><strong>Textos e posts</strong></td>
+        <td>Open Sans</td>
+        <td>Regular (400)</td>
+        <td>Corpo de textos, legendas longas</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr class="separador">
+
+  <strong style="font-family: 'Montserrat', sans-serif; color: var(--azul); text-transform: uppercase; font-size: 12px; letter-spacing: 1px; display: block; margin-bottom: 16px;">Símbolo / Logomarca — Conceito</strong>
+
+  <div class="card card-azul">
+    <div class="card-titulo">Direcionamento para o Designer</div>
+    <p><strong>Elemento central:</strong> Escudo simples e sólido (proteção/defesa) com uma estrela ou raio no interior (energia/futuro/juventude).</p>
+    <p><strong>Cores no símbolo:</strong> Azul como base, detalhe interno em amarelo/dourado.</p>
+    <p><strong>Texto:</strong> "FELIPE ANTONIO" acima em Montserrat Bold. "VEREADOR" abaixo em espaçamento generoso, menor.</p>
+    <p><strong>Versão alternativa:</strong> Iniciais "FA" em tipografia bold dentro do escudo minimalista.</p>
+    <p style="margin-top: 12px; padding: 10px 14px; background: #FFF8E1; border-radius: 8px; font-size: 12px;"><strong>Regra de ouro:</strong> O símbolo deve funcionar em: camisa branca silk, carro de som, banner 3m, story do Instagram e perfil de WhatsApp. Se não funciona em todos esses lugares com leitura clara — simplificar.</p>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 5: PILARES -->
+<div class="secao">
+  <div class="secao-header">
+    <div class="secao-numero">5</div>
+    <div>
+      <div class="secao-titulo">Pilares da Marca</div>
+      <div class="secao-subtitulo">Os três eixos de toda comunicação</div>
+    </div>
+  </div>
+
+  <p style="margin-bottom: 28px;">Toda postagem, fala, evento ou material deve se encaixar em um destes três pilares. Nada fora disso.</p>
+
+  <div class="pilar pilar-azul">
+    <div class="pilar-numero">01</div>
+    <div class="pilar-titulo">🛡 Família</div>
+    <div class="pilar-subtitulo">O Alicerce</div>
+    <p>Família não é pauta conservadora — é <strong>o lugar onde tudo começa e precisa ser protegido</strong>. Felipe defende a família que trabalha, que luta, que quer um futuro melhor para os filhos. Família real, não de discurso.</p>
+    <div style="margin-top: 14px;">
+      <span class="tag">Pais e mães</span>
+      <span class="tag">Educação dos filhos</span>
+      <span class="tag">Segurança</span>
+      <span class="tag">Valores</span>
+      <span class="tag">União familiar</span>
+    </div>
+  </div>
+
+  <div class="pilar pilar-amarelo">
+    <div class="pilar-numero">02</div>
+    <div class="pilar-titulo">⚡ Juventude</div>
+    <div class="pilar-subtitulo">A Causa Central</div>
+    <p>O jovem de Pedro Teixeira tem talento. O que falta é <strong>oportunidade, espaço e alguém que acredite</strong>. Felipe é esse alguém. Não fala <em>sobre</em> os jovens — fala <em>com</em> eles e <em>por</em> eles.</p>
+    <div style="margin-top: 14px;">
+      <span class="tag tag-amarelo">Histórias reais de jovens</span>
+      <span class="tag tag-amarelo">Talentos da cidade</span>
+      <span class="tag tag-amarelo">Perspectiva de futuro</span>
+      <span class="tag tag-amarelo">Oportunidades</span>
+    </div>
+  </div>
+
+  <div class="pilar pilar-verde">
+    <div class="pilar-numero">03</div>
+    <div class="pilar-titulo">⚽ Esporte</div>
+    <div class="pilar-subtitulo">A Ferramenta de Transformação</div>
+    <p>Esporte não aparece como lazer. Aparece como <strong>escola de vida</strong> — disciplina, respeito, superação, pertencimento. Uma quadra que funciona pode mudar uma geração inteira.</p>
+    <div style="margin-top: 14px;">
+      <span class="tag tag-verde">Disciplina</span>
+      <span class="tag tag-verde">Inclusão</span>
+      <span class="tag tag-verde">Prevenção</span>
+      <span class="tag tag-verde">Autoestima</span>
+      <span class="tag tag-verde">Superação</span>
+      <span class="tag tag-verde">Pertencimento</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 6: TOM DE VOZ -->
+<div class="secao secao-alt">
+  <div class="secao-header">
+    <div class="secao-numero">6</div>
+    <div>
+      <div class="secao-titulo">Tom de Voz</div>
+      <div class="secao-subtitulo">Como Felipe fala — e como não fala</div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <div class="tom-bloco">
+        <div class="tom-header tom-sim">✅ COMO FALAR</div>
+        <div class="tom-body">
+          <div class="tom-item">"A gente precisa dar mais oportunidade pros jovens daqui."</div>
+          <div class="tom-item">"Fui lá ver como tá a quadra. Precisa melhorar."</div>
+          <div class="tom-item">"Esse menino treina todo dia. Merece apoio."</div>
+          <div class="tom-item">"Nossa cidade tem talento. O que falta é incentivo."</div>
+          <div class="tom-item">"Fui falar com os pais. Eles pedem mais espaço pras crianças."</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="tom-bloco">
+        <div class="tom-header tom-nao">❌ NUNCA FALAR ASSIM</div>
+        <div class="tom-body">
+          <div class="tom-item">"Protocolamos uma indicação para análise da secretaria."</div>
+          <div class="tom-item">"É imperativo que sejam realizados investimentos."</div>
+          <div class="tom-item">"Enquanto gestor público, priorizo a..."</div>
+          <div class="tom-item">"Conforme deliberado em sessão ordinária..."</div>
+          <div class="tom-item">"Nosso mandato tem como diretriz estratégica..."</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: 24px; padding: 20px 24px; background: var(--azul); color: white; border-radius: 12px; text-align: center;">
+    <strong style="font-family: 'Montserrat', sans-serif; font-size: 15px;">Regra de Ouro do Tom de Voz</strong><br>
+    <span style="opacity: 0.9; margin-top: 8px; display: block;">Se o avô de 80 anos e o adolescente de 15 entenderem do mesmo jeito — está no tom certo.</span>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 7: PRISMA DE IDENTIDADE -->
+<div class="secao">
+  <div class="secao-header">
+    <div class="secao-numero">7</div>
+    <div>
+      <div class="secao-titulo">Prisma de Identidade</div>
+      <div class="secao-subtitulo">Os 6 facetas da marca Felipe Antonio</div>
+    </div>
+  </div>
+
+  <div class="prisma">
+    <div class="prisma-item">
+      <div class="prisma-label">Físique — Aparência</div>
+      <p>Presença física na comunidade. Energia esportiva. Visual acessível e natural — não formal, não marqueteiro.</p>
+    </div>
+    <div class="prisma-item">
+      <div class="prisma-label">Personalidade</div>
+      <p>Humilde, determinado, direto, genuíno. Nunca arrogante. Energia de quem acredita no que faz.</p>
+    </div>
+    <div class="prisma-item">
+      <div class="prisma-label">Relação com o Cidadão</div>
+      <p>"Ele é um de nós." Não há distância entre Felipe e o povo. A relação é de vizinhança, não de representação.</p>
+    </div>
+    <div class="prisma-item">
+      <div class="prisma-label">Cultura da Marca</div>
+      <p>Família, comunidade, esporte como escola de vida, fé genuína no potencial local.</p>
+    </div>
+    <div class="prisma-item">
+      <div class="prisma-label">Auto-Imagem</div>
+      <p>"Sou guardião do futuro da nossa comunidade." Sente o peso e o privilégio do cargo como responsabilidade.</p>
+    </div>
+    <div class="prisma-item">
+      <div class="prisma-label">Reflexo — Como Vê o Cidadão</div>
+      <p>"Os jovens daqui têm potencial. Só falta oportunidade." Vê o cidadão como capaz, merecedor, e subestimado.</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- SEÇÃO 8: ROTEIROS -->
+<div class="secao secao-alt">
+  <div class="secao-header">
+    <div class="secao-numero">8</div>
+    <div>
+      <div class="secao-titulo">15 Roteiros de Conteúdo</div>
+      <div class="secao-subtitulo">Prontos para gravar — adaptados para Felipe Antonio</div>
+    </div>
+  </div>
+
+  <p style="margin-bottom: 32px;">Cada roteiro tem <strong>Gancho</strong> (primeiros 3 segundos que prendem), <strong>Desenvolvimento</strong> (mensagem central) e <strong>CTA</strong> (chamada para ação). Linguagem 100% natural — para ser gravado andando, sentado ou em pé.</p>
+
+
+  <!-- ROTEIRO 1 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">1</div>
+      <div>
+        <div class="roteiro-tema">Quem é Felipe Antonio</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Apresentação · Pilar: Família + Juventude</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Direto</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Deixa eu te contar por que eu resolvi entrar na política."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Meu nome é Felipe Antonio, sou vereador aqui em Pedro Teixeira.<br><br>Eu cresci aqui. Conheço cada rua, cada família, cada jovem que tem talento mas não tem para onde ir.<br><br>E foi exatamente isso que me fez querer mudar alguma coisa. Não de fora. De dentro.<br><br>Eu acredito que a nossa cidade tem muito potencial. E que a política pode — e precisa — estar do lado das famílias e dos jovens daqui."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Me segue aqui e acompanha o trabalho. Vou mostrar tudo que tô fazendo por Pedro Teixeira."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Gravar andando pela cidade ou sentado em algum lugar reconhecível da cidade. Roupa casual, não terno. Tom de conversa íntima — como se falasse com um amigo.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 2 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">2</div>
+      <div>
+        <div class="roteiro-tema">Por que entrou na política</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Origem · Pilar: Família + Juventude</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Confissão</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Teve um dia que eu olhei pro jovem aqui da nossa cidade e pensei: alguém precisa fazer alguma coisa. E aí percebi que esse alguém podia ser eu."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Eu não entrei na política por cargo. Entrei porque vi de perto o que é um jovem sem perspectiva. Sem espaço. Sem incentivo.<br><br>Vi famílias se preocupando com o caminho que os filhos poderiam tomar. E vi que faltava alguém disposto a lutar por isso de verdade.<br><br>Não é fácil. Mas é necessário. E eu tô aqui por isso."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Me conta aqui nos comentários: o que você mais quer ver mudar em Pedro Teixeira?"</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Voz pausada, olhar direto para a câmera. Pode segurar um chimarrão ou café — humaniza bastante.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 3 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">3</div>
+      <div>
+        <div class="roteiro-tema">O que o esporte mudou na vida dele</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Pessoal · Pilar: Esporte</div>
+      </div>
+      <div class="roteiro-formato">História Pessoal</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"O esporte me ensinou coisas que nenhuma escola me ensinou."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Quando eu era jovem, o esporte foi o que me deu disciplina, foco e amigos de verdade.<br><br>Me ensinou que pra ganhar, você precisa treinar. Que perder faz parte. Que trabalhar em equipe é mais poderoso que ir sozinho.<br><br>E hoje, quando eu olho pra um jovem de Pedro Teixeira jogando, treinando, competindo — eu vejo tudo isso acontecendo.<br><br>Por isso o esporte é tão sério pra mim. Não é passatempo. É formação de caráter."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"O esporte te ensinou alguma coisa importante? Me conta aqui."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Ideal gravar em uma quadra ou campo da cidade. Ou com imagens de b-roll de crianças/jovens treinando ao fundo.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 4 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">4</div>
+      <div>
+        <div class="roteiro-tema">O problema que mais preocupa na cidade</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Realidade · Pilar: Juventude + Família</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Direto</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Sabe o que mais me preocupa hoje? Ver jovem bom sem ter pra onde ir."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Tem muito jovem aqui em Pedro Teixeira com talento de sobra. Com vontade de crescer.<br><br>Mas quando falta oportunidade, falta espaço, falta incentivo — esse jovem começa a perder o rumo.<br><br>E aí quem perde não é só ele. A cidade inteira perde.<br><br>É isso que me move. É isso que me faz ir atrás de melhorias nas quadras, nos campos, nos projetos pras crianças e adolescentes daqui."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Você concorda? O que você acha que falta mais pra nossa juventude hoje?"</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Tom mais sério aqui, mas sem drama. Transmite preocupação genuína, não discurso político.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 5 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">5</div>
+      <div>
+        <div class="roteiro-tema">Sonho para os jovens da cidade</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Visão · Pilar: Juventude</div>
+      </div>
+      <div class="roteiro-formato">Manifesto Curto</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Eu tenho um sonho pra Pedro Teixeira. E ele começa nas crianças."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Meu sonho é que daqui a alguns anos, toda criança dessa cidade tenha um lugar pra jogar, pra aprender, pra crescer.<br><br>Que os jovens não precisem escolher entre ficar aqui e ter futuro.<br><br>Que Pedro Teixeira seja um lugar onde quem nasce, quer ficar. E quem foi, quer voltar.<br><br>Isso é possível. Mas exige trabalho. E eu tô aqui pra isso."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Qual é o seu sonho pra nossa cidade? Me conta aqui embaixo."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Pode ser ao pôr do sol, em um ponto alto da cidade com a vista ao fundo. Tom esperançoso, olhar firme.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 6 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">6</div>
+      <div>
+        <div class="roteiro-tema">Visita em quadra ou campo</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Presença · Pilar: Esporte</div>
+      </div>
+      <div class="roteiro-formato">Vídeo no Local</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Tô aqui na quadra [nome do local] e preciso te mostrar uma coisa."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Olha aqui o estado desse espaço. [Mostra o local — seja bom ou precisando de melhorias].<br><br>[Se precisando de melhoria:] Esse é o lugar onde as crianças da nossa cidade vêm jogar. Elas merecem mais que isso. E eu tô trabalhando pra mudar.<br><br>[Se já melhorado:] Esse espaço foi conquistado porque a comunidade cobrou e a gente foi atrás. Isso aqui é de vocês."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Tem alguma quadra, campo ou espaço aqui na cidade que precisa de atenção? Me marca aqui ou manda mensagem."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Câmera na mão, andando pelo espaço. Não precisa edição sofisticada — o real tem mais força que o produzido.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 7 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">7</div>
+      <div>
+        <div class="roteiro-tema">Conversa com pais da cidade</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Bastidor · Pilar: Família</div>
+      </div>
+      <div class="roteiro-formato">Mini Entrevista</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Parei pra conversar com um pai/uma mãe aqui em Pedro Teixeira. Olha o que ele/ela me falou."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">[Breve entrevista com o pai/mãe — pergunta simples: "O que você quer de diferente pra cidade pro seu filho?"]<br><br>"Isso é o que a gente ouve quando vai nas ruas. Não é reclamação. É pedido. E pedido da família, pra mim, é prioridade."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Você é pai ou mãe aqui em Pedro Teixeira? O que você mais quer pro futuro do seu filho?"</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Formato orgânico, celular na mão. Pedir permissão antes de filmar. Mostra que Felipe realmente ouve as pessoas.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 8 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">8</div>
+      <div>
+        <div class="roteiro-tema">História de jovem da cidade</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Emoção · Pilar: Juventude + Esporte</div>
+      </div>
+      <div class="roteiro-formato">Mini Documentário</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Esse jovem aqui de Pedro Teixeira tem uma história que você precisa conhecer."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"[Nome do jovem] começou a treinar [esporte] com [X] anos. Sem estrutura, sem apoio, só com vontade.<br><br>Hoje ele [conquista, representação, evolução].<br><br>Histórias como essa mostram que o problema nunca foi falta de talento em Pedro Teixeira. O problema é falta de oportunidade.<br><br>E é exatamente isso que eu quero mudar."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Conhece algum jovem talentoso aqui da cidade que merece ser reconhecido? Me marca nos comentários."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Este é o formato de maior impacto emocional. Pedir ao jovem pra contar a própria história. Imagens de treino/jogo ao fundo. Edição simples com texto na tela com o nome e a conquista.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 9 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">9</div>
+      <div>
+        <div class="roteiro-tema">Bastidores do trabalho como vereador</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Transparência · Pilar: Política Simples</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Bastidor</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Você sabe o que um vereador realmente faz? Deixa eu te mostrar."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Hoje [ação concreta que realizou — visita, reunião, indicação, projeto].<br><br>A maioria das pessoas não vê esse trabalho. Não aparece em jornal. Mas é aqui que as coisas começam a mudar.<br><br>Cada visita, cada conversa, cada pedido que a gente faz — é um passo pra frente pras famílias de Pedro Teixeira."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Tem alguma demanda na sua rua ou bairro? Me fala aqui ou manda mensagem direta."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Câmera no bolso ou selfie mesmo. Quanto mais natural, mais verdadeiro parece. Nunca usar linguagem jurídica ou política nesses vídeos.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 10 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">10</div>
+      <div>
+        <div class="roteiro-tema">Ideia concreta para o esporte na cidade</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Proposta · Pilar: Esporte</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Proposta</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Tenho uma ideia pra Pedro Teixeira. E quero saber se você topa."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"A gente precisa de [projeto/ideia específica — escolinha de esporte, campeonato infantil, reforma de quadra].<br><br>Porque quando uma criança entra no esporte, ela aprende disciplina, faz amizades, descobre quem ela é.<br><br>Isso não é gasto. É investimento no futuro da nossa cidade.<br><br>Tô trabalhando pra que isso aconteça aqui."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Você apoiaria esse projeto? Me conta aqui nos comentários."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Pode usar imagens de crianças praticando esporte (com autorização) enquanto fala. Finaliza olhando direto pra câmera com energia positiva.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 11 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">11</div>
+      <div>
+        <div class="roteiro-tema">A falta de oportunidades — chamada à ação</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Provocação · Pilar: Juventude</div>
+      </div>
+      <div class="roteiro-formato">Reel Impacto</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Quando falta oportunidade, sobra frustração. E frustração tem um preço alto pras nossas famílias."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Um jovem sem o que fazer não é problema do jovem. É problema de uma cidade que não investiu nele.<br><br>Cada espaço abandonado, cada projeto que não saiu do papel, cada jovem que foi embora porque não via futuro aqui — é um sinal de que a gente pode fazer mais.<br><br>A boa notícia? A gente ainda tem tempo de mudar isso."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Compartilha esse vídeo com quem precisa ouvir isso."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Tom mais sério e firme. Olhar determinado. Esse vídeo pode ter maior alcance — boa ideia usar legenda no próprio vídeo.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 12 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">12</div>
+      <div>
+        <div class="roteiro-tema">Caminhando pela cidade</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Presença · Pilar: Família + Esporte</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Andando</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Deixa eu te mostrar um pouco de Pedro Teixeira — e te contar o que vejo quando ando por aqui."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"[Andando pela cidade, mostrando pontos conhecidos]<br><br>"Aqui nessa rua, tem família que conheço de anos. Ali naquele campo, cresci vendo gente jogar.<br><br>Essa cidade é de verdade. As pessoas são de verdade. E é por isso que o trabalho que a gente faz aqui precisa ser de verdade também.<br><br>Não dá pra ficar só no discurso. É preciso aparecer. Ouvir. Agir."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Que parte da nossa cidade você mais ama? Me conta nos comentários."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Melhor gravado com a câmera apontada pra cidade enquanto caminha — não selfie. Deixa aparecer rostos conhecidos, pessoas cumprimentando, detalhes da cidade.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 13 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">13</div>
+      <div>
+        <div class="roteiro-tema">Valores de família</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Identidade · Pilar: Família</div>
+      </div>
+      <div class="roteiro-formato">Reflexão Curta</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Tudo que sou hoje, aprendi em casa."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Respeito, responsabilidade, honestidade — aprendi isso da família.<br><br>E foi isso que me trouxe até aqui. Não foi ambição. Foi o que aprendi de quem eu amo.<br><br>É por isso que defendo tanto a família nessa cidade. Porque eu sei que quando a família tá bem, o filho tem mais chance. Tem mais base. Tem mais futuro.<br><br>E quando a família precisa de apoio, o poder público precisa estar do lado."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Qual foi o maior valor que sua família te ensinou? Me conta aqui."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Tom intimista. Pode incluir foto da família ao fundo ou segurar uma foto antiga. Sem exagero — naturalidade é o que conecta.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 14 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">14</div>
+      <div>
+        <div class="roteiro-tema">Evento ou campeonato</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Comunidade · Pilar: Esporte + Família</div>
+      </div>
+      <div class="roteiro-formato">Cobertura ao Vivo</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Olha o que tá acontecendo aqui em Pedro Teixeira hoje."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"[Nome do evento/campeonato]. Criança, família, comunidade reunida — tudo do jeito que tem que ser.<br><br>Isso aqui é Pedro Teixeira do melhor jeito. Pessoas se unindo, jovens competindo com garra, pais vibrando.<br><br>Momentos como esse me lembram por que vale a pena lutar por essa cidade."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Manda pra um amigo que perdeu o evento e precisava estar aqui."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Gravar no momento do evento. Mostrar a animação, as crianças jogando, os pais na arquibancada. Energia alta, voz animada.</div>
+    </div>
+  </div>
+
+
+  <!-- ROTEIRO 15 -->
+  <div class="roteiro">
+    <div class="roteiro-header">
+      <div class="roteiro-num">15</div>
+      <div>
+        <div class="roteiro-tema">"O futuro começa nas crianças" — Manifesto</div>
+        <div style="font-size: 11px; opacity: 0.7; margin-top: 2px;">Manifesto · Pilar: Família + Juventude + Esporte</div>
+      </div>
+      <div class="roteiro-formato">Vídeo Manifesto</div>
+    </div>
+    <div class="roteiro-body">
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-gancho">⚡ GANCHO</div>
+        <div class="roteiro-texto roteiro-gancho-texto">"Se você quer saber qual é o futuro de uma cidade, olha pra como ela trata as crianças."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-dev">▶ DESENVOLVIMENTO</div>
+        <div class="roteiro-texto roteiro-dev-texto">"Nenhuma criança deveria crescer sem oportunidade. Sem espaço pra jogar. Sem alguém acreditando nela.<br><br>Porque criança bem cuidada vira jovem com propósito. Jovem com propósito vira adulto que constrói a cidade.<br><br>É isso que eu quero pra Pedro Teixeira. Não só pra hoje — pra daqui a 10, 20 anos.<br><br>Raiz forte. Futuro certo. E essa raiz começa aqui, agora, nas nossas crianças."</div>
+      </div>
+      <div class="roteiro-bloco">
+        <div class="roteiro-label roteiro-label-cta">🎯 CTA</div>
+        <div class="roteiro-texto roteiro-cta-texto">"Compartilha esse vídeo com quem acredita no futuro de Pedro Teixeira."</div>
+      </div>
+      <div class="roteiro-dica"><strong>🎬 Dica de gravação:</strong> Este é o vídeo mais importante dos 15 — o manifesto da marca. Gravar com cuidado, boa luz. Pode ter trilha suave ao fundo. Olhar firme, voz convicta. Guardar para momento estratégico de lançamento ou campanha.</div>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- RODAPÉ -->
+<div class="rodape">
+  <div class="rodape-tagline">"Raiz forte. Futuro certo."</div>
+  <div class="rodape-nome">Felipe Antonio · Vereador · Pedro Teixeira / MG</div>
+  <div style="margin-top: 16px; opacity: 0.4; font-size: 11px; letter-spacing: 1px;">FAMÍLIA · JUVENTUDE · ESPORTE</div>
+</div>
+
+</body>
+</html>
